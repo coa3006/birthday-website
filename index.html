@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Something Special 💖</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Poppins:wght@300;400;500&family=Dancing+Script:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="intro">
+  <img src="bear.gif" alt="Cute Bear" />
+</div>
+  <div class="container hidden">
+    <button id="music-btn">▶ Play music</button>
+
+<audio id="bg-music">
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+    <h1>For Meethi Aka Bhalu 🌸</h1>
+    
+    <p>A little surprise is on the way…</p>
+
+    <div id="countdown">
+      <span id="days">00</span>d :
+      <span id="hours">00</span>h :
+      <span id="minutes">00</span>m :
+      <span id="seconds">00</span>s
+    </div>
+    <p id="blow-text">Blow the candles 🕯️</p>
+    <div id="cake-scene" class="hidden">
+  <div class="cake">
+  <div class="candles">
+    <div class="candle"><span class="flame"></span></div>
+    <div class="candle"><span class="flame"></span></div>
+    <div class="candle"><span class="flame"></span></div>
+  </div>
+
+  <div class="cake-body">
+  <div class="cake-left">
+    <div class="layer top"></div>
+    <div class="layer middle"></div>
+    <div class="layer bottom"></div>
+  </div>
+
+  <div class="cake-right">
+    <div class="layer top"></div>
+    <div class="layer middle"></div>
+    <div class="layer bottom"></div>
+  </div>
+</div>
+<div class="slice"></div>
+<div class="plate"></div>
+</div>
+  
+  <p id="final-text">Happy Birthday Bhaluuu 🎉💖</p>
+</div>
+    <p id="message"></p>
+    <p class="note">Please Be Wait Here Till Your Birthday🎂</p>
+  </div>
+  
+
+  <script src="script.js"></script>
+  <canvas id="fireworks"></canvas>
+
+  <script>
+  const blowText = document.getElementById("blow-text");
+
+  blowText.style.animation = "showBlowText 3s ease forwards";
+
+  setTimeout(() => {
+    blowText.style.display = "none";
+  }, 3000);
+</script>
+
+</body>
+
+
+</html>
