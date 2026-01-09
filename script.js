@@ -1,4 +1,4 @@
-const birthday = new Date("2026-01-10 03:35:10").getTime();
+const birthday = new Date("2026-04-10 00:00:00").getTime();
 
 setInterval(() => {
   const now = new Date().getTime();
